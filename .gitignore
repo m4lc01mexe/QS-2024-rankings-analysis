@@ -1,0 +1,18 @@
+# Raw and generated data
+data/*.csv
+*.csv
+!data/README.md
+
+# Chart files written by the notebook when run
+notebooks/*.png
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
